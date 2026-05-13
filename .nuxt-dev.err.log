@@ -1,0 +1,26 @@
+
+[41m[30m ERROR [39m[49m
+Another Nuxt dev server is already running:
+
+  PID:     22188
+  Dir:     D:/WORK/WORK/Pratiko
+  Started: 13/05/2026, 21:29:51
+
+Run [36mtaskkill /PID 22188 /F[39m to stop it.
+Set NUXT_IGNORE_LOCK=1 to bypass this check.
+
+
+
+[41m[30m ERROR [39m[49m Another Nuxt dev is already running (PID 22188).
+
+    [90mat [39m#acquireDevLock ([36m/D:/WORK/WORK/Pratiko/node_modules/@nuxt/cli/dist/dev-DFnFBw
+[43m[30m WARN [39m[49m [Icon] Collection [36mlucide[39m is not found locally
+We suggest to install it via [36mnpm i -D @iconify-json/lucide[39m to provide the best end-user experience.
+
+/Pratiko/node_modules/@nuxt/cli/dist/dev-DFnFBwYf.mjs:722:2[39m)
+    [90mat [39masync Object.run ([36m/D:/WORK/WORK/Pratiko/node_modules/@nuxt/cli/dist/dev-BejZ6jii.mjs:198:51[39m)
+    [90mat [39masync runCommand ([36m/D:/WORK/WORK/Pratiko/node_modules/@nuxt/cli/node_modules/citty/dist/index.mjs:228:47[39m)
+    [90mat [39masync runCommand ([36m/D:/WORK/WORK/Pratiko/node_modules/@nuxt/cli/node_modules/citty/dist/index.mjs:217:5[39m)
+    [90mat [39masync runMain ([36m/D:/WORK/WORK/Pratiko/node_modules/@nuxt/cli/node_modules/citty/dist/index.mjs:394:10[39m) 
+
+

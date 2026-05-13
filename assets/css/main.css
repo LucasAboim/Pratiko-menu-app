@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+:root {
+  --ui-radius: 0.45rem;
+  --ui-container: 88rem;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(16, 185, 129, 0.08), transparent 32rem),
+    linear-gradient(180deg, #fafafa 0%, #f4f4f5 100%);
+  color: #18181b;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.mobile-safe-bottom {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.glass-panel {
+  border: 1px solid rgba(24, 24, 27, 0.08);
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(18px);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 16rem minmax(0, 1fr);
+}
+
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    display: block;
+  }
+}
+
+.customer-shell {
+  min-height: 100dvh;
+  background:
+    linear-gradient(180deg, var(--menu-bg, #fff7ed) 0%, #ffffff 52%),
+    #ffffff;
+}
+
+.menu-card-shadow {
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+
